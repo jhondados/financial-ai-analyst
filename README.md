@@ -1,5 +1,7 @@
 # 💹 AI Financial Analyst
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/financial-ai-analyst/
+
 [![Reports](https://img.shields.io/badge/Reports%20Analyzed-12K%2B-blue)](.) [![Accuracy](https://img.shields.io/badge/EPS%20Forecast%20MAPE-4.8%25-green)](.) [![Coverage](https://img.shields.io/badge/Companies%20Covered-2%2C400-orange)](.)
 
 > **AI-powered financial analysis** covering 2,400 public companies. Parses earnings reports, CVM/SEC filings, calculates 50+ financial ratios, builds DCF models and generates investment theses in minutes.
